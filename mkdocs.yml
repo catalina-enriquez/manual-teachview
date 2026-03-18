@@ -1,0 +1,50 @@
+site_name: Manual TeachView — Circles Learning
+
+nav:
+  - Inicio: index.md
+  - Equipo interno:
+    - Equipo: equipo.md
+    - Sistema: sistema.md
+    - Operaciones diarias: operaciones.md
+    - Temporalidad: temporalidad.md
+    - Tareas manuales: tareas-manuales.md
+    - Consolidado: consolidado.md
+    - Plantillas de correo: plantillas.md
+    - Troubleshooting: troubleshooting.md
+  - Asistentes de grabación:
+    - Qué es TeachView: asistentes/que-es-teachview.md
+    - Instrucciones de grabación: asistentes/instrucciones-grabacion.md
+    - Cómo funciona la asignación: asistentes/asignacion.md
+    - Plataforma y app: asistentes/plataforma-app.md
+  - Recursos compartidos:
+    - Protocolo de observación: protocolo-observacion.md
+    - Plataforma TeachView: plataforma.md
+    - Consentimiento: consentimiento.md
+
+theme:
+  name: material
+  language: es
+  logo: img/logo-teachview.png
+  favicon: img/favicon-circles-black.png
+  font:
+    text: Montserrat
+    code: Roboto Mono
+  palette:
+    primary: custom
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - toc.integrate
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
