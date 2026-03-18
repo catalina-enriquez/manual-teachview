@@ -1,0 +1,1329 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../equipo/">
+      
+      
+        <link rel="next" href="../operaciones/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../img/favicon-circles-black.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.5">
+    
+    
+      
+        <title>Sistema - Manual TeachView — Circles Learning</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Montserrat";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sistema" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Manual TeachView — Circles Learning" class="md-header__button md-logo" aria-label="Manual TeachView — Circles Learning" data-md-component="logo">
+      
+  <img src="../img/logo-teachview.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Manual TeachView — Circles Learning
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sistema
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Manual TeachView — Circles Learning" class="md-nav__button md-logo" aria-label="Manual TeachView — Circles Learning" data-md-component="logo">
+      
+  <img src="../img/logo-teachview.png" alt="logo">
+
+    </a>
+    Manual TeachView — Circles Learning
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipo interno
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Equipo interno
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../equipo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sistema
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sistema
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#el-ciclo-de-vida-de-un-docente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El ciclo de vida de un docente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#los-14-estados-del-consolidado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Los 14 estados del consolidado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#columna-apoyo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Columna Apoyo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#correos-automaticos-del-sistema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Correos automáticos del sistema
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clasificacion-de-respuestas-con-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Clasificación de respuestas con IA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestion-de-kits-de-grabacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gestión de kits de grabación
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#eventos-de-calendar-automaticos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eventos de Calendar automáticos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glosario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Glosario
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operaciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operaciones diarias
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../temporalidad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Temporalidad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tareas-manuales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tareas manuales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../consolidado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Consolidado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../plantillas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plantillas de correo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Asistentes de grabación
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Asistentes de grabación
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asistentes/que-es-teachview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Qué es TeachView
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asistentes/instrucciones-grabacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instrucciones de grabación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asistentes/asignacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cómo funciona la asignación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../asistentes/plataforma-app/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plataforma y app
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recursos compartidos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Recursos compartidos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../protocolo-observacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protocolo de observación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../plataforma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plataforma TeachView
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../consentimiento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Consentimiento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sistema">Sistema<a class="headerlink" href="#sistema" title="Permanent link">&para;</a></h1>
+<p>Visión general del flujo de automatización, los estados del consolidado y las columnas del Sheet.</p>
+<h2 id="el-ciclo-de-vida-de-un-docente">El ciclo de vida de un docente<a class="headerlink" href="#el-ciclo-de-vida-de-un-docente" title="Permanent link">&para;</a></h2>
+<pre><code>1. Se inscribe en el Typeform
+        ↓
+2. CDDoc le envía correo de bienvenida
+        ↓
+3. El equipo crea su cuenta en TeachView + llena columna Clave
+        ↓
+4. El sistema le envía correo con credenciales (al día hábil siguiente)
+        ↓
+5. El docente responde → IA clasifica → equipo aprueba
+        ↓
+6. Se coordina la grabación (asistente + kit si necesita)
+        ↓
+7. Se realiza la grabación
+        ↓
+8. Sistema envía correo post-grabación (reporte + invitación feedback)
+        ↓
+9. Entrevista de feedback
+        ↓
+10. Docente listo — proceso completado
+</code></pre>
+<p>No todos pasan por todas las etapas. Algunos ya grabaron (van a "Subir grabación plataforma"). Otros no necesitan apoyo. Otros reagendan o se dan de baja.</p>
+<h2 id="los-14-estados-del-consolidado">Los 14 estados del consolidado<a class="headerlink" href="#los-14-estados-del-consolidado" title="Permanent link">&para;</a></h2>
+<p>El estado indica <strong>qué falta hacer</strong> con cada docente. El nombre siempre describe la acción pendiente.</p>
+<table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+<th>Qué pasa después</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Falta enviar correo CDDoc</strong></td>
+<td>Docente recién inscrito. Espera correo de bienvenida del CDDoc</td>
+<td>Sistema detecta correo CDDoc → "Crear cuenta TeachView"</td>
+</tr>
+<tr>
+<td><strong>Crear cuenta TeachView</strong></td>
+<td>CDDoc ya envió su correo. Falta crear la cuenta del docente</td>
+<td>Llenar columna Clave → auto-transiciona a "Enviar correo Circles"</td>
+</tr>
+<tr>
+<td><strong>Enviar correo Circles</strong></td>
+<td>Cuenta creada. El sistema enviará las credenciales</td>
+<td>Se envía automáticamente al día hábil siguiente (8:00am)</td>
+</tr>
+<tr>
+<td><strong>Correo Circles Enviado</strong></td>
+<td>Correo de credenciales enviado. Esperando respuesta</td>
+<td>Si responde → IA clasifica. Si no responde en 1 día hábil → "Enviar WhatsApp"</td>
+</tr>
+<tr>
+<td><strong>Enviar WhatsApp</strong></td>
+<td>Sin respuesta al correo. Se genera alerta para enviar WhatsApp</td>
+<td>Alerta a María Ignacia con mensaje pre-redactado. Recordatorio cada 3 días</td>
+</tr>
+<tr>
+<td><strong>Asignar asistente de grabación</strong></td>
+<td>Docente confirmó y necesita asistente presencial</td>
+<td>Sistema notifica a los 6 asistentes. El primero que responde queda asignado</td>
+</tr>
+<tr>
+<td><strong>Grabación confirmada</strong></td>
+<td>Todo listo: fecha, hora, sala y asistente (si aplica)</td>
+<td>Recordatorio 1 día antes (10:00am). Evento Calendar para secretarios CDDoc</td>
+</tr>
+<tr>
+<td><strong>Grabación realizada</strong></td>
+<td>La grabación se realizó</td>
+<td>Sistema envía correo post-grabación + alerta WhatsApp → auto-transiciona a "Entrevista feedback"</td>
+</tr>
+<tr>
+<td><strong>Subir grabación plataforma</strong></td>
+<td>Docente que ya grabó por su cuenta. Debe subir el video a TeachView</td>
+<td>Cuando lo suba → cambiar a "Grabación realizada"</td>
+</tr>
+<tr>
+<td><strong>Entrevista feedback</strong></td>
+<td>Grabación completada. Falta la entrevista</td>
+<td>Sistema detecta agendamiento en Calendar + recordatorio cada 3 días si no agenda</td>
+</tr>
+<tr>
+<td><strong>Docente listo</strong></td>
+<td>Proceso completado (grabación + entrevista)</td>
+<td>Estado final</td>
+</tr>
+<tr>
+<td><strong>Reagendar</strong></td>
+<td>Necesita nueva fecha de grabación</td>
+<td>Correo de reagendamiento automático cada 7 días</td>
+</tr>
+<tr>
+<td><strong>Se dio de baja</strong></td>
+<td>Docente se retiró del piloto</td>
+<td>Estado final. Calendar se cancela automáticamente</td>
+</tr>
+<tr>
+<td><strong>Inscripción no válida</strong></td>
+<td>Inscripción que no corresponde (duplicada, no es docente, prueba)</td>
+<td>Estado final. Anotar motivo en "Comentarios internos"</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>"Realizada" es un valor antiguo aceptado por el sistema, equivalente a "Docente listo".</p>
+</div>
+<h2 id="columna-apoyo">Columna Apoyo<a class="headerlink" href="#columna-apoyo" title="Permanent link">&para;</a></h2>
+<p>La columna Apoyo se detecta automáticamente a partir de los comentarios del docente y los comentarios del equipo TeachView, o se llena manualmente.</p>
+<table>
+<thead>
+<tr>
+<th>Valor</th>
+<th>Significado</th>
+<th>Consecuencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Con apoyo</strong></td>
+<td>Necesita asistente de grabación presencial</td>
+<td>Pasa por "Asignar asistente". Evento Calendar con personas autorizadas para retiro de kit</td>
+</tr>
+<tr>
+<td><strong>Retira insumos</strong></td>
+<td>Retira trípode/micrófono en Secretaría CDDoc personalmente</td>
+<td>Pasa directo a "Grabación confirmada". Evento Calendar diferenciado</td>
+</tr>
+<tr>
+<td><strong>Sin apoyo</strong></td>
+<td>No necesita nada</td>
+<td>Pasa directo a "Grabación confirmada". Sin evento Calendar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="correos-automaticos-del-sistema">Correos automáticos del sistema<a class="headerlink" href="#correos-automaticos-del-sistema" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Correo</th>
+<th>Destinatario</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Correo de credenciales (5 variantes)</td>
+<td>Docente</td>
+<td>Diario 8:00</td>
+</tr>
+<tr>
+<td>Correo post-grabación</td>
+<td>Docente</td>
+<td>Diario 8:00</td>
+</tr>
+<tr>
+<td>Correo de reagendamiento</td>
+<td>Docente en "Reagendar"</td>
+<td>Diario 8:00, cada 7 días</td>
+</tr>
+<tr>
+<td>Recordatorio de grabación</td>
+<td>Docente</td>
+<td>Diario 10:00, 1 día antes</td>
+</tr>
+<tr>
+<td>Recordatorio al CDDoc</td>
+<td>Bastián (CDDoc), CC mjaraa@uc.cl</td>
+<td>Diario 8:00</td>
+</tr>
+<tr>
+<td>Oferta de grabación a asistentes</td>
+<td>Los 6 asistentes</td>
+<td>Cada 2h</td>
+</tr>
+<tr>
+<td>Recordatorio al asistente</td>
+<td>Asistente asignado</td>
+<td>Diario 10:00, 1 día antes</td>
+</tr>
+<tr>
+<td>Alerta de WhatsApp post-credenciales</td>
+<td>María Ignacia</td>
+<td>Diario 9:00</td>
+</tr>
+<tr>
+<td>Alerta de WhatsApp post-grabación</td>
+<td>María Ignacia</td>
+<td>Diario 8:00</td>
+</tr>
+<tr>
+<td>Alerta de WhatsApp feedback</td>
+<td>María Ignacia</td>
+<td>Diario 9:00</td>
+</tr>
+<tr>
+<td>Alerta de conflicto de kit</td>
+<td>María Ignacia</td>
+<td>Cada 2h</td>
+</tr>
+<tr>
+<td>Resumen diario</td>
+<td>Catalina + María Ignacia</td>
+<td>Diario 8:00</td>
+</tr>
+<tr>
+<td>Resumen semanal ejecutivo</td>
+<td>Sebastián (TO), Catalina (CC)</td>
+<td>Viernes 16:00</td>
+</tr>
+<tr>
+<td>Liquidación mensual</td>
+<td>Cada asistente, Catalina (CC)</td>
+<td>Día 2 de cada mes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="clasificacion-de-respuestas-con-ia">Clasificación de respuestas con IA<a class="headerlink" href="#clasificacion-de-respuestas-con-ia" title="Permanent link">&para;</a></h2>
+<p>Cuando un docente responde por correo, Gemini lee la respuesta, la clasifica y propone acciones.</p>
+<p><strong>9 categorías</strong>: Confirma fecha, Cambia fecha, Avisará después, Solicita apoyo, Pregunta, Confirma recepción, Se da de baja, Otro, Propone fecha entrevista.</p>
+<p><strong>Flujo</strong>:</p>
+<ol>
+<li>Cada 2h, el sistema busca nuevas respuestas → la IA clasifica → escribe en pestaña "Pendientes de revisión"</li>
+<li>El equipo revisa cada fila. Si es correcta, marca checkbox. Si la IA se equivocó, corrige las celdas antes de marcar</li>
+<li>Cada 15 min, el sistema aplica las filas aprobadas al Consolidado y las mueve a "Historial aprobados"</li>
+</ol>
+<h2 id="gestion-de-kits-de-grabacion">Gestión de kits de grabación<a class="headerlink" href="#gestion-de-kits-de-grabacion" title="Permanent link">&para;</a></h2>
+<p>El CDDoc tiene 2 kits (1 iPhone + 1 Android) y 1 celular institucional Android.</p>
+<ul>
+<li><strong>Asignación automática</strong>: según SO del celular del docente</li>
+<li><strong>Detección de conflictos</strong>: saturación (3+ simultáneas), mismo kit, SO desconocido, grabaciones consecutivas (&lt;30 min)</li>
+<li><strong>Alertas</strong>: correo agrupado a María Ignacia con opciones de resolución</li>
+<li><strong>Auto-resolución</strong>: el conflicto desaparece cuando la condición cambia</li>
+</ul>
+<h2 id="eventos-de-calendar-automaticos">Eventos de Calendar automáticos<a class="headerlink" href="#eventos-de-calendar-automaticos" title="Permanent link">&para;</a></h2>
+<p>Cuando una grabación "Con apoyo" o "Retira insumos" pasa a "Grabación confirmada", se crea un evento en Google Calendar para los secretarios del CDDoc.</p>
+<ul>
+<li><strong>Invitados</strong>: secretaria CDDoc + asistente asignado (si es "Con apoyo")</li>
+<li><strong>Descripción</strong>: incluye qué kit preparar y personas autorizadas</li>
+<li><strong>Horario de colación</strong> (13:00-14:00): advertencia automática de retirar kit antes de las 13:00</li>
+<li><strong>Actualizaciones</strong>: si cambia fecha, hora o asistente → el evento se actualiza. Si se cancela → se elimina</li>
+</ul>
+<h2 id="glosario">Glosario<a class="headerlink" href="#glosario" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Qué es</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TeachView</strong></td>
+<td>App de grabación y análisis de clases con IA</td>
+</tr>
+<tr>
+<td><strong>CDDoc</strong></td>
+<td>Centro de Desarrollo Docente de la UC. Co-ejecutor del piloto</td>
+</tr>
+<tr>
+<td><strong>Typeform</strong></td>
+<td>Formulario online donde los docentes se inscriben al piloto</td>
+</tr>
+<tr>
+<td><strong>Consolidado</strong></td>
+<td>Google Sheet central donde se gestiona todo el flujo</td>
+</tr>
+<tr>
+<td><strong>Gemini</strong></td>
+<td>IA de Google que clasifica las respuestas de docentes</td>
+</tr>
+<tr>
+<td><strong>Kit de grabación</strong></td>
+<td>Trípode + micrófono + accesorios. Hay uno para iPhone y otro para Android</td>
+</tr>
+<tr>
+<td><strong>REASIGNAR</strong></td>
+<td>Palabra que se escribe en "Asistente asignado" para forzar una reasignación</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.integrate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
